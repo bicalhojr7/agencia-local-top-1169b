@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>agencia LOCAL TOP | Autoridade Máxima no Digital</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary": "#ffffff",
+                        "primary-fixed": "#d4e3ff",
+                        "error": "#ba1a1a",
+                        "outline-variant": "#c4c6cf",
+                        "secondary-fixed-dim": "#adc7ff",
+                        "secondary-container": "#0070ea",
+                        "on-surface-variant": "#43474e",
+                        "on-secondary-fixed-variant": "#004493",
+                        "error-container": "#ffdad6",
+                        "surface-container": "#eeeeee",
+                        "on-tertiary-container": "#848789",
+                        "on-background": "#1a1c1c",
+                        "secondary": "#0059bb",
+                        "tertiary-fixed-dim": "#c4c7c9",
+                        "surface-variant": "#e2e2e2",
+                        "on-tertiary-fixed-variant": "#444749",
+                        "primary-fixed-dim": "#afc8f0",
+                        "surface": "#f9f9f9",
+                        "on-error-container": "#93000a",
+                        "surface-tint": "#476083",
+                        "on-secondary-container": "#fefcff",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-fixed": "#191c1e",
+                        "on-secondary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "surface-dim": "#dadada",
+                        "primary-container": "#001f3f",
+                        "surface-container-highest": "#e2e2e2",
+                        "tertiary-fixed": "#e0e3e5",
+                        "on-primary-container": "#6f88ad",
+                        "surface-container-high": "#e8e8e8",
+                        "surface-container-low": "#f3f3f4",
+                        "inverse-on-surface": "#f0f1f1",
+                        "secondary-fixed": "#d8e2ff",
+                        "inverse-surface": "#2f3131",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-container": "#1c1f21",
+                        "on-primary-fixed-variant": "#2f486a",
+                        "outline": "#74777f",
+                        "on-secondary-fixed": "#001a41",
+                        "inverse-primary": "#afc8f0",
+                        "primary": "#000613",
+                        "on-primary-fixed": "#001c3a",
+                        "on-surface": "#1a1c1c",
+                        "surface-bright": "#f9f9f9",
+                        "tertiary": "#040607",
+                        "background": "#f9f9f9"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "base": "8px",
+                        "margin-desktop": "64px",
+                        "gutter": "24px",
+                        "margin-mobile": "20px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter"],
+                        "headline-md": ["Montserrat"],
+                        "display-lg": ["Montserrat"],
+                        "body-md": ["Inter"],
+                        "display-lg-mobile": ["Montserrat"],
+                        "label-sm": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "display-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "label-sm": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .glass {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- 1. TopAppBar (Shared Component) -->
+<header class="fixed top-0 left-0 w-full z-50 bg-surface/70 backdrop-blur-xl border-b border-white/20 shadow-xl transition-all duration-300">
+<nav class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-4 flex justify-between items-center">
+<div class="font-display-lg-mobile text-display-lg-mobile font-bold text-secondary tracking-tight">
+                agencia <span class="text-primary-container">LOCAL TOP</span>
+</div>
+<!-- Desktop Nav -->
+<div class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant hover:text-secondary font-label-sm text-label-sm transition-all hover:scale-105" href="#servicos">Serviços</a>
+<a class="text-on-surface-variant hover:text-secondary font-label-sm text-label-sm transition-all hover:scale-105" href="#diferenciais">Diferenciais</a>
+<a class="text-on-surface-variant hover:text-secondary font-label-sm text-label-sm transition-all hover:scale-105" href="#faq">FAQ</a>
+<a class="bg-primary-container text-on-primary px-6 py-2 rounded-2xl font-label-sm text-label-sm hover:scale-105 transition-all" href="https://wa.me/5500000000000">Falar Agora</a>
+</div>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-secondary" id="menu-toggle">
+<span class="material-symbols-outlined text-4xl">menu</span>
+</button>
+</nav>
+<!-- Mobile Drawer -->
+<div class="hidden md:hidden absolute top-full left-0 w-full bg-surface border-b border-outline-variant p-6 space-y-4" id="mobile-menu">
+<a class="block text-headline-md font-headline-md text-secondary" href="#servicos">Serviços</a>
+<a class="block text-headline-md font-headline-md text-secondary" href="#diferenciais">Diferenciais</a>
+<a class="block text-headline-md font-headline-md text-secondary" href="#faq">FAQ</a>
+<a class="block bg-secondary text-on-secondary p-4 rounded-2xl text-center font-bold" href="https://wa.me/5500000000000">Falar com Especialista</a>
+</div>
+</header>
+<main class="pt-24">
+<!-- 2. Hero Section -->
+<section class="relative px-margin-mobile md:px-margin-desktop py-12 md:py-24 overflow-hidden">
+<div class="max-w-container-max mx-auto grid md:grid-cols-2 gap-12 items-center">
+<div class="reveal">
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:text-display-lg md:font-display-lg text-primary mb-6">
+                        Sua Presença Digital com <span class="text-secondary">Autoridade Máxima</span>
+</h1>
+<p class="text-body-lg font-body-lg text-on-surface-variant mb-10 max-w-lg">
+                        Estratégias premium de marketing local desenhadas para empresas que não aceitam ser apenas mais uma no Google. Domine seu bairro, sua cidade, seu nicho.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="bg-secondary text-on-secondary px-8 py-4 rounded-2xl font-bold text-center hover:scale-105 transition-all shadow-xl" href="https://wa.me/5500000000000">
+                            Falar com Especialista
+                        </a>
+<a class="border-2 border-secondary text-secondary px-8 py-4 rounded-2xl font-bold text-center hover:bg-secondary/5 transition-all" href="#servicos">
+                            Nossos Serviços
+                        </a>
+</div>
+</div>
+<div class="relative reveal">
+<div class="rounded-2xl overflow-hidden shadow-2xl transform rotate-2 hover:rotate-0 transition-transform duration-500">
+<img alt="Reunião Estratégica" class="w-full h-auto object-cover" data-alt="A professional business meeting scene in a high-end, modern glass-walled conference room. A diverse team of experts is collaborating around a sleek table, lit by soft, natural daylight. The atmosphere is sophisticated and results-oriented, reflecting a premium corporate identity with deep navy and vibrant blue tones. The visual style is clean, modern, and conveys established authority." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgXOPEQLhbFPMS-AUS2vnAesKEp2G9M7dvBWYGfrDCN0ngzzDwI489HY8O9G8T8m1Y2gfCXs6jcoV_FMY1h8NDPdX4cZKK6k5qQU_vnjsE3X14vtwDHlcjVb_XVH9n-2AcJhZwfWQeZOwx5oVeNk4NRJ9RLzTTy3SkF30x64_0BKVZXKUts6CrWwmKMp2g9WegpAhepWABYYStCG-cmNfZBH6spJKlAjNM3qimjt7z3jy0G2scW4sD1jKPJAlxxQS1c-AsZVZZm8jO"/>
+</div>
+<div class="absolute -bottom-6 -left-6 glass p-6 rounded-2xl shadow-xl hidden md:block">
+<p class="text-secondary font-bold text-headline-md">+150%</p>
+<p class="text-on-surface-variant text-label-sm">Crescimento Médio ROI</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. Seção de Dor -->
+<section class="bg-surface-container-low px-margin-mobile md:px-margin-desktop py-20">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-16 reveal">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Por que sua empresa ainda não decolou?</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto">Identificamos os 3 maiores gargalos que impedem o crescimento de negócios locais no ambiente digital.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="bg-white p-8 rounded-2xl shadow-xl reveal border-t-4 border-error">
+<span class="material-symbols-outlined text-error text-5xl mb-6">person_search</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Invisibilidade Local</h3>
+<p class="text-on-surface-variant">Seus clientes estão procurando seus serviços agora mesmo, mas estão encontrando seus concorrentes em vez de você.</p>
+</div>
+<!-- Card 2 -->
+<div class="bg-white p-8 rounded-2xl shadow-xl reveal border-t-4 border-error">
+<span class="material-symbols-outlined text-error text-5xl mb-6">speed</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Lentidão Fatal</h3>
+<p class="text-on-surface-variant">Um site lento custa dinheiro. 53% dos usuários abandonam páginas que demoram mais de 3 segundos para carregar.</p>
+</div>
+<!-- Card 3 -->
+<div class="bg-white p-8 rounded-2xl shadow-xl reveal border-t-4 border-error">
+<span class="material-symbols-outlined text-error text-5xl mb-6">trending_down</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Marca Sem Brilho</h3>
+<p class="text-on-surface-variant">Uma identidade visual amadora transmite insegurança. No mercado premium, a primeira impressão é a única que conta.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Serviços (Grid Moderno) -->
+<section class="px-margin-mobile md:px-margin-desktop py-20" id="servicos">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 reveal gap-6">
+<div class="max-w-xl">
+<span class="text-secondary font-bold uppercase tracking-widest text-label-sm">O Que Fazemos</span>
+<h2 class="font-display-lg-mobile text-display-lg-mobile text-primary mt-4">Soluções 360° para Dominação de Mercado</h2>
+</div>
+</div>
+<div class="grid md:grid-cols-12 gap-6">
+<!-- Bento Grid Layout -->
+<div class="md:col-span-8 bg-primary-container p-10 rounded-2xl text-on-primary shadow-2xl reveal group overflow-hidden relative">
+<div class="relative z-10">
+<span class="material-symbols-outlined text-6xl text-secondary-fixed mb-6">ads_click</span>
+<h3 class="text-2xl font-bold mb-4">Gestão de Tráfego Pago</h3>
+<p class="text-on-primary-container max-w-md">Anúncios de alta conversão no Google e Meta Ads focados em trazer leads qualificados prontos para comprar.</p>
+</div>
+<div class="absolute bottom-[-20%] right-[-10%] opacity-10 group-hover:scale-110 transition-transform duration-700">
+<span class="material-symbols-outlined text-[200px]">ads_click</span>
+</div>
+</div>
+<div class="md:col-span-4 bg-white p-10 rounded-2xl shadow-xl reveal flex flex-col justify-between border border-outline-variant/30">
+<div>
+<span class="material-symbols-outlined text-5xl text-secondary mb-6">language</span>
+<h3 class="text-xl font-bold text-primary mb-4">Criação de Sites</h3>
+<p class="text-on-surface-variant">Landing pages ultra-rápidas e otimizadas para conversão máxima em dispositivos móveis.</p>
+</div>
+</div>
+<div class="md:col-span-4 bg-white p-10 rounded-2xl shadow-xl reveal flex flex-col justify-between border border-outline-variant/30">
+<div>
+<span class="material-symbols-outlined text-5xl text-secondary mb-6">palette</span>
+<h3 class="text-xl font-bold text-primary mb-4">Branding Premium</h3>
+<p class="text-on-surface-variant">Reposicionamento de marca para atrair clientes de alto ticket e elevar sua percepção de valor.</p>
+</div>
+</div>
+<div class="md:col-span-8 bg-secondary p-10 rounded-2xl text-on-secondary shadow-2xl reveal relative overflow-hidden">
+<div class="relative z-10 flex flex-col h-full justify-center">
+<h3 class="text-2xl font-bold mb-4">Consultoria de Vendas</h3>
+<p class="text-on-secondary/80 max-w-md">Não apenas geramos leads, ajudamos sua equipe a fechar negócios com scripts e processos validados.</p>
+</div>
+<span class="material-symbols-outlined absolute top-10 right-10 text-8xl opacity-20">query_stats</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. Diferenciais -->
+<section class="bg-surface-container-highest px-margin-mobile md:px-margin-desktop py-20" id="diferenciais">
+<div class="max-w-container-max mx-auto grid md:grid-cols-2 gap-16 items-center">
+<div class="order-2 md:order-1 reveal">
+<img alt="Escritório Moderno" class="rounded-2xl shadow-2xl" data-alt="A minimalist and ultra-modern office interior featuring clean lines, expansive windows, and ergonomic designer furniture. The space is illuminated by soft, indirect lighting that highlights the white surfaces and navy blue accents. Professional yet creative energy flows through the environment, embodying a premium agency culture. The visual tone is high-end, sophisticated, and trustworthy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQ3g4A2Twwm006lfVlichGcfcMe5h8GL82lPhJXcaMdTFwI-ZZhYNXzSS5hyLiNB4RDJUuksqwmE9R74n24FpLG1evDgOK9Q-00ts4uaXCJ8Fzen_HxaDSTDt8s9H658SOxD5Wfgvz7v--KK0td-Ck1BuJh0tIXkV9PmYO7DPMLL3_QNNnPzI0NBFlsgGL5Ry3OUNE2Ef55pi00vsI_p9e2eXZwoDJ9YijYe6ftz0lc2ZX41GgZGu_pQZX8X0DNX-Ezj_SGNmmihwl"/>
+</div>
+<div class="order-1 md:order-2 reveal">
+<h2 class="font-display-lg-mobile text-display-lg-mobile text-primary mb-8">Por que somos a escolha das marcas líderes?</h2>
+<ul class="space-y-6">
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary bg-secondary/10 p-2 rounded-full">support_agent</span>
+<div>
+<h4 class="font-bold text-primary">Atendimento VIP 24h</h4>
+<p class="text-on-surface-variant">Sua empresa não para, e nós também não. Suporte ágil para qualquer necessidade.</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary bg-secondary/10 p-2 rounded-full">monitoring</span>
+<div>
+<h4 class="font-bold text-primary">Foco Absoluto em ROI</h4>
+<p class="text-on-surface-variant">Não entregamos métricas de vaidade. Nosso foco é dinheiro no seu caixa.</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary bg-secondary/10 p-2 rounded-full">verified</span>
+<div>
+<h4 class="font-bold text-primary">Metodologia Exclusiva</h4>
+<p class="text-on-surface-variant">Processos testados em mais de 50 nichos diferentes com resultados comprovados.</p>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- 6. Prova Social -->
+<section class="px-margin-mobile md:px-margin-desktop py-20 overflow-hidden">
+<div class="max-w-container-max mx-auto">
+<h2 class="font-display-lg-mobile text-display-lg-mobile text-center text-primary mb-16 reveal">O que nossos parceiros dizem</h2>
+<div class="flex flex-col md:flex-row gap-8 overflow-x-auto pb-8 snap-x">
+<!-- Depoimento 1 -->
+<div class="min-w-[300px] flex-1 bg-white p-8 rounded-2xl shadow-xl snap-center reveal border border-outline-variant/20">
+<div class="flex text-secondary mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="italic text-on-surface-variant mb-8">"Triplicamos nosso faturamento em apenas 4 meses de parceria. A consultoria de vendas foi o diferencial que faltava."</p>
+<div class="flex items-center gap-4">
+<img alt="Avatar" class="w-12 h-12 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdVISUQPnSNmK1Qsn1zjZCWgCu5tziXOrJi_1P3rSvQl9pfr7yvhvfxwMuH-u88DeJ7sxTWu2OjuGiisQ3-rsPfAtYCLRuTgAEN3xuzyM0dMty_BHjP3IQLnN7BgaBTP7ZXe1-le4aJJkbamGMip0tpEJ3Ry9I4GbHipYV8d6_1G_Wo-HDZonikwsVdoTVo-jOpbIPOg_f-lTHsqs5KA79fUrBNF3RXUJ7KxkpWgrulxKhEeBkKARUMhwAqJozgszwS3THSguee0Fz"/>
+<div>
+<p class="font-bold text-primary">Ricardo Santos</p>
+<p class="text-label-sm text-on-surface-variant">CEO, Premium Real Estate</p>
+</div>
+</div>
+</div>
+<!-- Depoimento 2 -->
+<div class="min-w-[300px] flex-1 bg-white p-8 rounded-2xl shadow-xl snap-center reveal border border-outline-variant/20">
+<div class="flex text-secondary mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="italic text-on-surface-variant mb-8">"O novo site é impecável. A velocidade de carregamento e o design moderno mudaram o patamar da nossa clínica."</p>
+<div class="flex items-center gap-4">
+<img alt="Avatar" class="w-12 h-12 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTQPKJMhVJBzIfdBGNpiPYsD91pDIMvsXQtpyJxE2PtPYqG-qHh57pP3CM4QkKAOG0YngxMJdTNSiaoGiya3YNG_CHI5HDhlUJp03NXk771hozuKHdnZfo54CvTdQPE1JxHjehPVKMp3rhaDy2_DdajawdUyxT9LFnSd4Q-RBgtM1lRHG7pA1fxEf70vusPjXFdOzFYasvhRUrHJtR9gIfDQXP9OGMU85W_TYlPWH1RCuyiEZdKkd_TdJNFqFu2bi3_ybZgXgCG89B"/>
+<div>
+<p class="font-bold text-primary">Dra. Mariana Lima</p>
+<p class="text-label-sm text-on-surface-variant">Diretora, Oral Design</p>
+</div>
+</div>
+</div>
+<!-- Depoimento 3 -->
+<div class="min-w-[300px] flex-1 bg-white p-8 rounded-2xl shadow-xl snap-center reveal border border-outline-variant/20">
+<div class="flex text-secondary mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="italic text-on-surface-variant mb-8">"Atendimento impecável. Parece que fazem parte da nossa equipe interna. Recomendo de olhos fechados."</p>
+<div class="flex items-center gap-4">
+<img alt="Avatar" class="w-12 h-12 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKn5v86vVcYehOPYCDFxlxAevETe3r8pB8R7kjkxrXYix1fQfrXRJebSqqDgM8LV11EbaXeSPbD5r4l2dzKYMrKPkZaXjd1gXJlVJp2gZyk8SQmOZE8uOPbDlKXFTC_iDpTduiO3sMF3l3D_lbSifH7OGdJlQC35Mtl_5ZMyEaWrQPox5o5_Rh8Ao7R094pCqXErgmPBitNlSQkYkjEzVL08PFLweIUSUbHrNKMqmnVcPoPX6732uqJ9QoKXJQadeveNWxoAUAK8AG"/>
+<div>
+<p class="font-bold text-primary">André Oliveira</p>
+<p class="text-label-sm text-on-surface-variant">Sócio, TechSolutions</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. FAQ Section -->
+<section class="bg-white px-margin-mobile md:px-margin-desktop py-20" id="faq">
+<div class="max-w-3xl mx-auto reveal">
+<h2 class="font-display-lg-mobile text-display-lg-mobile text-center text-primary mb-12">Dúvidas Frequentes</h2>
+<div class="space-y-4">
+<div class="border border-outline-variant rounded-2xl overflow-hidden">
+<button class="faq-btn w-full p-6 text-left flex justify-between items-center font-bold text-primary bg-surface transition-colors hover:bg-surface-container">
+<span>Quanto tempo para ver os primeiros resultados?</span>
+<span class="material-symbols-outlined transition-transform">expand_more</span>
+</button>
+<div class="faq-content hidden p-6 text-on-surface-variant border-t border-outline-variant">
+                            Normalmente, em campanhas de tráfego pago, os resultados começam a aparecer na primeira semana. Projetos de SEO e Branding levam de 3 a 6 meses para maturidade completa.
+                        </div>
+</div>
+<div class="border border-outline-variant rounded-2xl overflow-hidden">
+<button class="faq-btn w-full p-6 text-left flex justify-between items-center font-bold text-primary bg-surface transition-colors hover:bg-surface-container">
+<span>Preciso ter um investimento mínimo em anúncios?</span>
+<span class="material-symbols-outlined transition-transform">expand_more</span>
+</button>
+<div class="faq-content hidden p-6 text-on-surface-variant border-t border-outline-variant">
+                            Recomendamos um valor que faça sentido para o seu nicho. Durante nossa consultoria gratuita, fazemos uma análise do seu mercado para sugerir o investimento ideal para ter ROI positivo.
+                        </div>
+</div>
+<div class="border border-outline-variant rounded-2xl overflow-hidden">
+<button class="faq-btn w-full p-6 text-left flex justify-between items-center font-bold text-primary bg-surface transition-colors hover:bg-surface-container">
+<span>O contrato tem fidelidade?</span>
+<span class="material-symbols-outlined transition-transform">expand_more</span>
+</button>
+<div class="faq-content hidden p-6 text-on-surface-variant border-t border-outline-variant">
+                            Acreditamos em resultados. Nossos contratos são flexíveis, mas recomendamos um ciclo mínimo de 3 meses para que a inteligência das campanhas seja totalmente otimizada.
+                        </div>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. CTA Final & BottomNavBar -->
+<section class="px-margin-mobile md:px-margin-desktop py-20">
+<div class="max-w-container-max mx-auto bg-primary-container rounded-[2rem] p-12 text-center text-on-primary relative overflow-hidden reveal">
+<div class="relative z-10">
+<h2 class="font-display-lg-mobile text-display-lg-mobile md:text-display-lg mb-6">Pronto para ser o Número 1?</h2>
+<p class="text-body-lg mb-10 max-w-xl mx-auto text-on-primary-container">Não deixe sua empresa nas mãos do acaso. Agende agora uma consultoria estratégica gratuita.</p>
+<a class="inline-block bg-secondary text-on-secondary px-10 py-5 rounded-2xl font-bold text-xl hover:scale-105 transition-all shadow-2xl" href="https://wa.me/5500000000000">
+                        Agendar Consultoria Grátis
+                    </a>
+</div>
+<!-- Abstract Bg Elements -->
+<div class="absolute top-0 right-0 w-64 h-64 bg-secondary/20 rounded-full blur-3xl -mr-32 -mt-32"></div>
+<div class="absolute bottom-0 left-0 w-64 h-64 bg-secondary/10 rounded-full blur-3xl -ml-32 -mb-32"></div>
+</div>
+</section>
+</main>
+<!-- 9. Footer (Shared Component) -->
+<footer class="bg-primary px-margin-mobile md:px-margin-desktop py-12 text-on-primary">
+<div class="max-w-container-max mx-auto flex flex-col md:flex-row justify-between gap-gutter">
+<div class="space-y-4">
+<div class="font-headline-md text-headline-md font-bold">
+                    agencia LOCAL TOP
+                </div>
+<p class="max-w-xs text-outline-variant">Elevando o padrão do marketing local brasileiro com estratégias premium e foco em resultados reais.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-8">
+<div>
+<h4 class="font-bold mb-4">Links</h4>
+<ul class="space-y-2 text-label-sm">
+<li><a class="text-outline-variant hover:text-on-primary hover:underline transition-all" href="#servicos">Serviços</a></li>
+<li><a class="text-outline-variant hover:text-on-primary hover:underline transition-all" href="#diferenciais">Diferenciais</a></li>
+<li><a class="text-outline-variant hover:text-on-primary hover:underline transition-all" href="#faq">FAQ</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-4">Legal</h4>
+<ul class="space-y-2 text-label-sm">
+<li><a class="text-outline-variant hover:text-on-primary hover:underline transition-all" href="#">Privacidade</a></li>
+<li><a class="text-outline-variant hover:text-on-primary hover:underline transition-all" href="#">Termos</a></li>
+</ul>
+</div>
+<div class="col-span-2 md:col-span-1">
+<h4 class="font-bold mb-4">Redes</h4>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-outline-variant hover:text-secondary cursor-pointer">share</span>
+<span class="material-symbols-outlined text-outline-variant hover:text-secondary cursor-pointer">public</span>
+</div>
+</div>
+</div>
+</div>
+<div class="max-w-container-max mx-auto border-t border-white/10 mt-12 pt-8 text-center text-label-sm text-outline-variant">
+            © 2024 agencia LOCAL TOP. Todos os direitos reservados.
+        </div>
+</footer>
+<!-- BottomNavBar / WhatsApp Floating (Shared Component logic) -->
+<div class="fixed bottom-6 right-6 z-50 flex flex-col gap-4">
+<a class="bg-secondary text-on-secondary rounded-full p-4 flex items-center justify-center shadow-xl hover:scale-110 transition-transform active:scale-90 duration-150 animate-bounce" href="https://wa.me/5500000000000" target="_blank">
+<span class="material-symbols-outlined text-3xl" data-weight="fill">chat</span>
+</a>
+</div>
+<script>
+        // Menu Toggle Logic
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // FAQ Accordion Logic
+        const faqBtns = document.querySelectorAll('.faq-btn');
+        faqBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const content = btn.nextElementSibling;
+                const icon = btn.querySelector('.material-symbols-outlined');
+                
+                content.classList.toggle('hidden');
+                icon.classList.toggle('rotate-180');
+            });
+        });
+
+        // Intersection Observer for Reveal Animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('py-2', 'shadow-2xl');
+                header.classList.remove('py-4');
+            } else {
+                header.classList.add('py-4');
+                header.classList.remove('py-2', 'shadow-2xl');
+            }
+        });
+    </script>
+</body></html>
